@@ -1,0 +1,8 @@
+{
+  "name": "ChorusTrack - Android Choir Management",
+  "description": "A comprehensive attendance and choir management system featuring role-based access, data visualization, and automated reminders.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
